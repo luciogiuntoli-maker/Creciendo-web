@@ -181,3 +181,16 @@ footer{background:var(--blanco);border-top:1px solid var(--linea);color:var(--gr
 .aparecer{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
 .aparecer.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.aparecer{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* Faciales: píldoras que despliegan una explicación corta */
+.desplegables .ayuda{flex-basis:100%;font-size:.78rem;color:var(--dorado);letter-spacing:.08em}
+.pildora{font-family:var(--sans);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--linea);padding:.5rem .9rem;color:var(--ciruela);background:var(--blanco);cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s}
+.pildora::after{content:"+";font-size:.95rem;line-height:1;transition:transform .25s}
+.pildora:hover{border-color:var(--ciruela);transform:translateY(-2px);box-shadow:0 6px 16px rgba(74,46,92,.12)}
+.pildora[aria-expanded="true"]{background:var(--ciruela);color:#fff;border-color:var(--ciruela)}
+.pildora[aria-expanded="true"]::after{transform:rotate(45deg)}
+.explicacion{flex-basis:100%;background:var(--ciruela-suave);border-left:2px solid var(--ciruela);padding:1.1rem 1.3rem;margin-top:.4rem;animation:desplegar .3s ease}
+.explicacion b{font-family:var(--serif);font-weight:500;font-size:1.3rem;color:var(--ciruela-osc);display:block}
+.tratamiento .texto .explicacion p{margin:.3rem 0 .9rem;color:var(--tinta)}
+.explicacion .enlace{margin-top:0!important}
+@keyframes desplegar{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}

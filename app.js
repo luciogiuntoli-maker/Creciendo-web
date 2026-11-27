@@ -49,3 +49,17 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
 }), { threshold: .12 });
 document.querySelectorAll('.aparecer').forEach(el => io.observe(el));
+
+// Faciales: cada píldora abre su explicación (una a la vez); tocarla de nuevo la cierra
+const pildoras = [...document.querySelectorAll('.pildora')];
+pildoras.forEach(p => p.addEventListener('click', () => {
+  const abrir = p.getAttribute('aria-expanded') !== 'true';
+  pildoras.forEach(o => {
+    o.setAttribute('aria-expanded', 'false');
+    document.getElementById(o.getAttribute('aria-controls')).hidden = true;
+  });
+  if (abrir) {
+    p.setAttribute('aria-expanded', 'true');
+    document.getElementById(p.getAttribute('aria-controls')).hidden = false;
+  }
+}));

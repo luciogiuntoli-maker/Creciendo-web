@@ -130,7 +130,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="img/icono.png">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -282,8 +282,39 @@
         <p>En Creciendo combinamos diferentes técnicas cosmiátricas y tecnologías estéticas para abordar las necesidades particulares de cada piel.</p>
         <p>Ofrecemos procedimientos como higiene facial profunda, hidratación, peelings cosméticos, microneedling (Dermapen), láser de picosegundos, radiofrecuencia y otras tecnologías orientadas a mejorar la textura, la luminosidad, la firmeza y la calidad general de la piel.</p>
         <p>Cada tratamiento se selecciona de manera personalizada, respetando las características y necesidades cutáneas, priorizando el equilibrio, la funcionalidad y el bienestar de la piel.</p>
-        <div class="etiquetas">
-          <span>Higiene facial profunda</span><span>Hidratación</span><span>Peelings cosméticos</span><span>Dermapen</span><span>Láser de picosegundos</span><span>Radiofrecuencia</span>
+        <div class="etiquetas desplegables">
+          <small class="ayuda">Tocá cada uno para ver de qué se trata</small>
+          <button type="button" class="pildora" aria-expanded="false" aria-controls="fac-0">Higiene facial profunda</button><button type="button" class="pildora" aria-expanded="false" aria-controls="fac-1">Hidratación</button><button type="button" class="pildora" aria-expanded="false" aria-controls="fac-2">Peelings cosméticos</button><button type="button" class="pildora" aria-expanded="false" aria-controls="fac-3">Dermapen</button><button type="button" class="pildora" aria-expanded="false" aria-controls="fac-4">Láser de picosegundos</button><button type="button" class="pildora" aria-expanded="false" aria-controls="fac-5">Radiofrecuencia</button>
+          <div class="explicacion" id="fac-0" hidden>
+            <b>Higiene facial profunda</b>
+            <p>Limpieza en varios pasos que retira impurezas, células muertas y el exceso de grasa. Deja la piel limpia, oxigenada y lista para cualquier otro tratamiento.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por higiene facial profunda." href="#contacto">Consultar por higiene facial profunda</a>
+          </div>
+          <div class="explicacion" id="fac-1" hidden>
+            <b>Hidratación</b>
+            <p>Devuelve agua y nutrientes a la piel y refuerza su barrera natural. Ideal para pieles secas, apagadas o castigadas por el sol y el frío.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por hidratación." href="#contacto">Consultar por hidratación</a>
+          </div>
+          <div class="explicacion" id="fac-2" hidden>
+            <b>Peelings cosméticos</b>
+            <p>Renuevan la capa más superficial de la piel con activos suaves. Ayudan a mejorar la textura, la luminosidad y las manchas leves.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por peelings cosméticos." href="#contacto">Consultar por peelings cosméticos</a>
+          </div>
+          <div class="explicacion" id="fac-3" hidden>
+            <b>Dermapen</b>
+            <p>Microneedling: microagujas que estimulan la producción natural de colágeno. Se usa para mejorar la firmeza, los poros, las marcas y la textura.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por Dermapen." href="#contacto">Consultar por Dermapen</a>
+          </div>
+          <div class="explicacion" id="fac-4" hidden>
+            <b>Láser de picosegundos</b>
+            <p>Pulsos de luz ultracortos que actúan sobre manchas y pigmentos y estimulan la renovación de la piel, con una recuperación mínima.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por láser de picosegundos." href="#contacto">Consultar por láser de picosegundos</a>
+          </div>
+          <div class="explicacion" id="fac-5" hidden>
+            <b>Radiofrecuencia</b>
+            <p>Calor controlado en las capas profundas de la piel que estimula el colágeno. Ayuda a mejorar la firmeza y la flacidez de forma suave.</p>
+            <a class="enlace" data-wa="Hola, quisiera consultar por radiofrecuencia." href="#contacto">Consultar por radiofrecuencia</a>
+          </div>
         </div>
         <a class="enlace" data-wa="Hola, quisiera consultar por los Tratamientos Faciales Personalizados." href="#contacto">Consultar tratamientos</a>
       </div>
@@ -384,6 +415,6 @@
 
 <a class="flotante" data-wa="Hola, quisiera realizar una consulta." href="#contacto" aria-label="Escribir por WhatsApp"><svg><use href="#wa"/></svg></a>
 
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
